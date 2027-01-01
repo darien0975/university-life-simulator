@@ -1,0 +1,36 @@
+[
+  {
+    "id": "academic",
+    "title": "學業菁英",
+    "score": "學業",
+    "threshold": 600
+  },
+  {
+    "id": "social",
+    "title": "人際高手",
+    "score": "人際",
+    "threshold": 600
+  },
+  {
+    "id": "career",
+    "title": "職場實踐者",
+    "score": "職場力",
+    "threshold": 600
+  },
+  {
+    "id": "club",
+    "title": "社團傳奇",
+    "score": "社團",
+    "threshold": 600
+  },
+  {
+    "id": "allround",
+    "title": "全方位發展",
+    "allThreshold": 450
+  },
+  {
+    "id": "free",
+    "title": "自由自在的大學生",
+    "fallback": true
+  }
+]

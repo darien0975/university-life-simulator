@@ -1,0 +1,53 @@
+[
+  {
+    "id": "campus",
+    "name": "校內工讀",
+    "ap": 2,
+    "income": 4000,
+    "score": 14,
+    "health": -5,
+    "desc": "時間固定、工作輕鬆，只少量耗體力。"
+  },
+  {
+    "id": "convenience",
+    "name": "便利商店",
+    "ap": 3,
+    "income": 6500,
+    "score": 18,
+    "health": 0,
+    "desc": "排班時間長、很吃 AP，但工作輕鬆，不扣健康。"
+  },
+  {
+    "id": "restaurant",
+    "name": "餐飲服務",
+    "ap": 2,
+    "income": 6500,
+    "score": 18,
+    "health": -16,
+    "desc": "時間較短，但久站忙碌很耗體力，會扣健康（練出 VIT+1）。",
+    "stat": {
+      "VIT": 1
+    }
+  },
+  {
+    "id": "tutor",
+    "name": "家教",
+    "ap": 2,
+    "income": 8000,
+    "score": 20,
+    "health": -4,
+    "desc": "收入最高、耗腦力，少量扣健康。需要 INT ≥ 55。",
+    "require": {
+      "INT": 55
+    }
+  },
+  {
+    "id": "event_staff",
+    "name": "活動工讀",
+    "ap": 1,
+    "income": 3000,
+    "score": 10,
+    "health": -7,
+    "desc": "短期活動、時間短，但當天跑來跑去會累。"
+  }
+]

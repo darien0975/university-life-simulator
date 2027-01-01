@@ -1,0 +1,25 @@
+{
+  "version": "5.0.1",
+  "initialMoney": 10000,
+  "livingExpense": 5500,
+  "apPerTurn": 5,
+  "healthMax": 100,
+  "healthInitial": 100,
+  "healthDecayPerTurn": 2,
+  "semesterFee": 15000,
+  "lowHealthThreshold": 30,
+  "lowHealthCheckPenalty": -10,
+  "scoreMax": 1000,
+  "statMin": 0,
+  "statMax": 100,
+  "initialStatRange": [
+    28,
+    58
+  ],
+  "graduationCredits": 128,
+  "holidayFactor": {
+    "winter": 1.0,
+    "summer": 2.0
+  },
+  "_note": "假期倍率為初版建議值：寒假以 1 個月、暑假以 2 個月結算生活費與基本支出，可在此調整。"
+}
